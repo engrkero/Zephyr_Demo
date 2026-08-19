@@ -1,0 +1,27 @@
+{
+  "name": "@zephyr/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ZEPHYR privacy-preserving anti-fraud messenger — MVP backend",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "db:schema": "psql \"$DATABASE_URL\" -f src/db/schema.sql",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fastify/rate-limit": "^9.1.0",
+    "argon2": "^0.41.1",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.28.1",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.8"
+  }
+}
